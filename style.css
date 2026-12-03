@@ -25,11 +25,19 @@ body {
   background: rgb(57, 58, 60);
 }
 
+title {}
+
 h1,
 h2,
 h3,
 h4 {
-  line-height: 1.2;
+  line-height: 0.8;
+  text-align: center;
+  
+}
+
+p {
+  text-align: center;
 }
 
 a {
