@@ -19,7 +19,7 @@ body {
 }
 
 .page-wrapper {
-  max-width: 60rem;
+  max-width: 100rem;
   margin: auto;
   padding: 1rem;
   background: rgb(57, 58, 60);
@@ -31,13 +31,20 @@ h1,
 h2,
 h3,
 h4 {
-  line-height: 0.8;
+  font-size: 12pt;
   text-align: center;
-  
+
 }
 
 p {
   text-align: center;
+  font-size: 8pt;
+  margin-block-end: 20px;
+}
+
+ul {
+  font-size: 8pt;
+
 }
 
 a {
@@ -50,3 +57,13 @@ a:focus-visible {
 }
 
 /* Design the layout and all three sidebar menus yourself. */
+section.intro {
+  content: "";
+  width: 1890px;
+  height: 675px;
+  display: block;
+  background-image: url("./Dark\ Sci-Fi\ Conveyor\ Belt.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  transform: translateX(-155px);
+}
